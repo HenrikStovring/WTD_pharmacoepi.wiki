@@ -1,5 +1,3 @@
-# Papers on Waiting Time Distribution
-
 - Bødkergaard K, Selmer RM, Hallas J, Kjerpeseth LJ, Skovlund E, Støvring H.
 Using multiple random index dates with the reverse waiting time distribution
 improves precision of estimated prescription durations. Pharmacoepidemiol Drug
